@@ -1,0 +1,1128 @@
+[
+    {
+        "id": "ddc7bbca16cfa95d",
+        "type": "tab",
+        "label": "บันทึกข้อมูล",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "a3e72e3f38e32b8b",
+        "type": "ui_template",
+        "z": "ddc7bbca16cfa95d",
+        "group": "c80a3cc0193bdf07",
+        "name": "",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    .myclass{\n        border-radius: 12px !important;\n        box-shadow: 0 8px 35px rgba(0,0,0,0.4) !important;\n        border: 0.0001px solid white !important;\n        background-color : #000000 !important;\n    }\n    .myclass2{\n        border-radius: 999px !important;\n        background-color : red !important;\n    }\n    body{\n        background-image: url(\"/low.png\") !important ;\n        background-size: 80% !important ;\n        background-repeat: no-repeat;\n        background-position: center;\n    }\n</style>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 80,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "511993ec21778120",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "0c59155f630d2494",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "idcard",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "myclass",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "0ffea1a2a4a4f6fa",
+        "type": "remote-access",
+        "z": "ddc7bbca16cfa95d",
+        "confignode": "fd5820681d85df53",
+        "name": "",
+        "verbose": 0,
+        "x": 100,
+        "y": 80,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "0d46cbf56fbba78c",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "str",
+        "x": 110,
+        "y": 600,
+        "wires": [
+            [
+                "1c0a9f26aca1072e"
+            ]
+        ]
+    },
+    {
+        "id": "1c0a9f26aca1072e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 7",
+        "func": "var message = {\n    \"title\": \"ชื่อ\",\n    \"body\" : \"มาดูเร็วๆ 🫨🫨🫨\"\n};\n\nmsg.payload = message;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 240,
+        "y": 600,
+        "wires": [
+            [
+                "e20c100a8767e08e"
+            ]
+        ]
+    },
+    {
+        "id": "e20c100a8767e08e",
+        "type": "remote-notification",
+        "z": "ddc7bbca16cfa95d",
+        "confignode": "e7b58fd695281e9e",
+        "name": "",
+        "notificationTitle": "payload.title",
+        "notificationTitleType": "msg",
+        "notificationBody": "payload.body",
+        "notificationBodyType": "msg",
+        "notificationSound": "default",
+        "notificationSoundComputed": "payload.sound",
+        "notificationSoundComputedType": "msg",
+        "output": 1,
+        "x": 410,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ddee7650f083b2ff",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "100",
+        "payloadType": "num",
+        "x": 110,
+        "y": 540,
+        "wires": [
+            [
+                "a5ad2f7fa9f399ec"
+            ]
+        ]
+    },
+    {
+        "id": "64bffc96f3ee2ffa",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "Gas to InfluxDB",
+        "func": "let message = msg.payload;\nmsg.payload =\n{\n    gas: message\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "39225468578c042d",
+        "type": "ui_text_input",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "name",
+        "tooltip": "",
+        "group": "0c59155f630d2494",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 570,
+        "y": 80,
+        "wires": [
+            [
+                "72772d8fd78cde41"
+            ]
+        ]
+    },
+    {
+        "id": "a7e20bb58ac42e79",
+        "type": "ui_text_input",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "StudentID",
+        "tooltip": "",
+        "group": "0c59155f630d2494",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 580,
+        "y": 120,
+        "wires": [
+            [
+                "0ae46b446a5b23d1"
+            ]
+        ]
+    },
+    {
+        "id": "a5ad2f7fa9f399ec",
+        "type": "random",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "low": "0",
+        "high": "50",
+        "inte": "true",
+        "property": "payload",
+        "x": 240,
+        "y": 540,
+        "wires": [
+            [
+                "64bffc96f3ee2ffa"
+            ]
+        ]
+    },
+    {
+        "id": "26ef5b342d7238b0",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "send",
+        "func": "let name = flow.get(\"name\");\nlet studentID = flow.get(\"studentID\");\nlet idcard = flow.get(\"idcard\");\n\nvar check = msg.payload;\n\nif (check === \"ok\"){\n    msg.topic = \"INSERT INTO pak (idcard, studentID, name) VALUES (?, ?, ?)\";\n    msg.payload = [idcard, studentID, name];\n\n    return msg;\n}\n\n\n// if (check === \"ok\"){\n//     msg.payload = [\n//         {\n//             measurement: \"card_log\",\n//             tags: {\n//                 name: name,\n//                 studentID: studentID\n//             },\n//             fields: {\n//                 idcard: idcard\n//             },\n//             timestamp: new Date()   // หรือให้ Influx ทำเองก็ได้\n//         }\n//     ];\n//     return msg;\n// }",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 360,
+        "wires": [
+            [
+                "9684531ec9face79",
+                "cbd629d91b9c93dc"
+            ]
+        ]
+    },
+    {
+        "id": "9684531ec9face79",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 940,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "f68103fc29393d99",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "xxxx3x",
+        "payloadType": "str",
+        "x": 570,
+        "y": 200,
+        "wires": [
+            [
+                "511993ec21778120",
+                "01eb079d30881be1"
+            ]
+        ]
+    },
+    {
+        "id": "68cbe7a7cbcda6ad",
+        "type": "ui_button",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "group": "0c59155f630d2494",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "confirm",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "green",
+        "className": "",
+        "icon": "",
+        "payload": "ok",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 560,
+        "y": 360,
+        "wires": [
+            [
+                "26ef5b342d7238b0"
+            ]
+        ]
+    },
+    {
+        "id": "01eb079d30881be1",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETidcard",
+        "func": "flow.set(\"idcard\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0ae46b446a5b23d1",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETStudentID",
+        "func": "flow.set(\"studentID\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "72772d8fd78cde41",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETname",
+        "func": "flow.set(\"name\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cbd629d91b9c93dc",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 940,
+        "y": 340,
+        "wires": [
+            [
+                "8ca3e7412c786b1e"
+            ]
+        ]
+    },
+    {
+        "id": "8ca3e7412c786b1e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 12",
+        "func": "if (msg.error) {\n\n    // ตรวจ error duplicate (ER_DUP_ENTRY)\n    if (msg.error.code === \"ER_DUP_ENTRY\" || msg.error.errno === 1062) {\n        msg.payload = \"เคยกรอกแล้ว\";\n        return msg;\n    }\n\n    // Error อื่น ๆ\n    msg.payload = \"Error: \" + msg.error.message;\n    return msg;\n}\n\n// ถ้าไม่ error → insert สำเร็จ\nmsg.payload = \"บันทึกสำเร็จ\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 340,
+        "wires": [
+            [
+                "aa957c0867a1b7d5"
+            ]
+        ]
+    },
+    {
+        "id": "aa957c0867a1b7d5",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1310,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "4a3b9165037cb1a9",
+        "type": "mqtt in",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "topic": "5/rfid",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 570,
+        "y": 240,
+        "wires": [
+            [
+                "01eb079d30881be1",
+                "511993ec21778120"
+            ]
+        ]
+    },
+    {
+        "id": "c0c8f59fe136e42c",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "getById",
+        "func": "let id = msg.payload\nmsg.payload = [id]\nmsg.topic = \"SELECT * FROM `pak` WHERE idcard = ?;\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 560,
+        "wires": [
+            [
+                "6078b98517b16b2b"
+            ]
+        ]
+    },
+    {
+        "id": "6078b98517b16b2b",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1100,
+        "y": 560,
+        "wires": [
+            [
+                "d3901cccc3473c83",
+                "02c545ae2235d5f5",
+                "299bb516d217602a",
+                "a94332264cdd4db5"
+            ]
+        ]
+    },
+    {
+        "id": "d3901cccc3473c83",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "name",
+        "format": "{{msg.payload[0].name}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1270,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "02c545ae2235d5f5",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "StudentID",
+        "format": "{{msg.payload[0].StudentID}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1280,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "35f57a0bb56522fa",
+        "type": "mqtt in",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "topic": "5/rfid",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 670,
+        "y": 560,
+        "wires": [
+            [
+                "c0c8f59fe136e42c",
+                "6aede1e589246f5c"
+            ]
+        ]
+    },
+    {
+        "id": "e299d9972a578274",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "Delete",
+        "func": "let idcard = flow.get(\"idcard\");\nlet check = msg.payload;\n\nif (check === \"ok\"){\n    msg.topic = \"DELETE FROM pak WHERE idcard = ?\";\n    msg.payload = [idcard];\n\n    return msg;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 660,
+        "wires": [
+            [
+                "7a26d96d81701637"
+            ]
+        ]
+    },
+    {
+        "id": "7a26d96d81701637",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1060,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49f183e2fe92ef39",
+        "type": "ui_dropdown",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "place": "Select option",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "value": "",
+                "label": ""
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "x": 340,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a71e25a429d6f92a",
+        "type": "ui_button",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "group": "0c59155f630d2494",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Delete",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "red",
+        "className": "",
+        "icon": "",
+        "payload": "ok",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 690,
+        "y": 660,
+        "wires": [
+            [
+                "e299d9972a578274"
+            ]
+        ]
+    },
+    {
+        "id": "299bb516d217602a",
+        "type": "switch",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "empty"
+            },
+            {
+                "t": "nempty"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1490,
+        "y": 560,
+        "wires": [
+            [
+                "6857b8947b26ab78"
+            ],
+            [
+                "243989206e3c384f",
+                "26f2a8c84c5fbbd2"
+            ]
+        ]
+    },
+    {
+        "id": "6857b8947b26ab78",
+        "type": "change",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "ยังไม่ลงทะเบียน",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1660,
+        "y": 520,
+        "wires": [
+            [
+                "8616aa525f367cae",
+                "e956b7f25aea664c"
+            ]
+        ]
+    },
+    {
+        "id": "8616aa525f367cae",
+        "type": "ui_toast",
+        "z": "ddc7bbca16cfa95d",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "red",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "Status",
+        "name": "Status",
+        "x": 1850,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e956b7f25aea664c",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "myclass",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 2030,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "243989206e3c384f",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 8",
+        "func": "msg.payload = {\n    Status: \"ลงทะเบียนแล้ว\",\n    Name: msg.payload[0].name,\n    StudentID: msg.payload[0].StudentID\n};\n\nmsg.payload = JSON.stringify(msg.payload, null, 2);   // แปลงเป็นข้อความอ่านง่าย\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1640,
+        "y": 600,
+        "wires": [
+            [
+                "8616aa525f367cae"
+            ]
+        ]
+    },
+    {
+        "id": "26f2a8c84c5fbbd2",
+        "type": "change",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "ลงทะเบียนแล้ว",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1660,
+        "y": 640,
+        "wires": [
+            [
+                "e956b7f25aea664c"
+            ]
+        ]
+    },
+    {
+        "id": "a94332264cdd4db5",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "send",
+        "func": "let name = msg.payload[0].name;\nlet studentID = msg.payload[0].StudentID;\nlet idcard = flow.get(\"idcard\");\nlet time = flow.get(\"time\");\n\nmsg.topic = \"INSERT INTO date (name, studentID, idcard, time, State) VALUES (?, ?, ?, ?, ?)\";\nmsg.payload = [name, studentID, idcard, time, \"มา\"];\n\nreturn msg;\n\n\n// if (check === \"ok\"){\n//     msg.payload = [\n//         {\n//             measurement: \"card_log\",\n//             tags: {\n//                 name: name,\n//                 studentID: studentID\n//             },\n//             fields: {\n//                 idcard: idcard\n//             },\n//             timestamp: new Date()   // หรือให้ Influx ทำเองก็ได้\n//         }\n//     ];\n//     return msg;\n// }",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1090,
+        "y": 620,
+        "wires": [
+            [
+                "6078b98517b16b2b"
+            ]
+        ]
+    },
+    {
+        "id": "ebd8e4963dd0612c",
+        "type": "ui_date_picker",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "date",
+        "group": "0c59155f630d2494",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "x": 570,
+        "y": 160,
+        "wires": [
+            [
+                "8a11fabce82aaa1e"
+            ]
+        ]
+    },
+    {
+        "id": "2250396c3d3e332f",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETtime",
+        "func": "flow.set(\"time\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a40a340025931ffb",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1120,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "6aede1e589246f5c",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "getById",
+        "func": "let id = flow.get(\"idcard\");\nlet time = flow.get(\"time\");\nmsg.payload = [id, time]\nmsg.topic = \"SELECT * FROM `date` WHERE (idcard, time) = (?, ?);\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 520,
+        "wires": [
+            [
+                "4b01a23aaabf5584"
+            ]
+        ]
+    },
+    {
+        "id": "4b01a23aaabf5584",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1100,
+        "y": 520,
+        "wires": [
+            [
+                "91c15f4ae7a3c8cb",
+                "b3180ffaf3c58f42",
+                "171bb9e602ef3d43"
+            ]
+        ]
+    },
+    {
+        "id": "91c15f4ae7a3c8cb",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1350,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "8a11fabce82aaa1e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "format",
+        "func": "// 1. รับค่า Timestamp จาก Date Picker\n// ค่าที่ส่งออกมาใน msg.payload คือ Timestamp (เป็นมิลลิวินาที)\nvar timestamp = msg.payload;\n\n// 2. สร้าง Date Object จาก Timestamp\nvar dateObject = new Date(timestamp);\n\n// 3. ดึงค่า วัน เดือน ปี (เป็นตัวเลข)\nvar day = dateObject.getDate();\n// เดือน: ต้องบวก 1 เพราะ getMonth() จะเริ่มจาก 0 (ม.ค. = 0)\nvar month = dateObject.getMonth() + 1; \nvar year = dateObject.getFullYear();\n\n// 4. จัดรูปแบบ วัน/เดือน/ปี ให้อ่านง่าย\n// ตัวอย่างรูปแบบ: 12/01/2025\nvar formattedDate = day.toString().padStart(2, '0') + '/' + \n                    month.toString().padStart(2, '0') + '/' + \n                    year;\n                    \n// 5. เตรียมค่า msg.payload ใหม่ (คุณสามารถส่งค่าได้หลายแบบ)\n\n// ตัวอย่างที่ 1: ส่งเป็นข้อความรวม\nmsg.payload = formattedDate; \n// ผลลัพธ์: \"12/01/2025\"\n\n// ตัวอย่างที่ 2: ส่งเป็น Object ที่มีค่าแยกกัน (มีประโยชน์กว่า)\n/*\nmsg.payload = {\n    timestamp: timestamp,\n    day: day,\n    month: month,\n    year: year,\n    formatted: formattedDate\n};\n*/\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 950,
+        "y": 140,
+        "wires": [
+            [
+                "a40a340025931ffb",
+                "2250396c3d3e332f"
+            ]
+        ]
+    },
+    {
+        "id": "b3180ffaf3c58f42",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "มาป่าว",
+        "format": "{{msg.payload[0].State}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "171bb9e602ef3d43",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "วันที่",
+        "format": "{{msg.payload[0].time}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "c80a3cc0193bdf07",
+        "type": "ui_group",
+        "name": "control",
+        "tab": "fdf790ea8f9b9116",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0c59155f630d2494",
+        "type": "ui_group",
+        "name": "บันทึก",
+        "tab": "642c6b3b759d81df",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "fd5820681d85df53",
+        "type": "remote-config",
+        "name": "Pedo",
+        "host": "localhost",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "4lh74iavsqcx98a27hvawz2azmqg1ib36g61a0ttxj89jbjefq7ga48dw8bbg62h",
+        "server": "nodered05.remote-red.com",
+        "region": "sg"
+    },
+    {
+        "id": "e7b58fd695281e9e",
+        "type": "remote-config",
+        "name": "Node-RED UI",
+        "host": "localhost",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "izqxhmd6iwberjmpw5wz6ff88lynvgyvuoaf0r75b1ynrahxalnzbgs56d0hsct3",
+        "server": "nodered05.remote-red.com",
+        "region": "sg"
+    },
+    {
+        "id": "96a28bbb72e41089",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "localhost",
+        "port": "3306",
+        "db": "student",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "4bf93674057dfbec",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "5",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "19bfb56d82d66af6",
+        "type": "ui_group",
+        "name": "แสดงผล",
+        "tab": "642c6b3b759d81df",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "fdf790ea8f9b9116",
+        "type": "ui_tab",
+        "name": "Kaipum",
+        "icon": "dashboard",
+        "order": 6,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "642c6b3b759d81df",
+        "type": "ui_tab",
+        "name": "ui",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c3704e017d719362",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-contrib-remote": "2.0.4",
+            "node-red-node-random": "0.4.1",
+            "node-red-node-mysql": "2.0.0"
+        }
+    }
+]
