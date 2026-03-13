@@ -1,0 +1,5690 @@
+[
+    {
+        "id": "f34a12245daae0bb",
+        "type": "tab",
+        "label": "Kaipum",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "39095bad0ff0fbfa",
+        "type": "tab",
+        "label": "sth",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f000aa00b15a9e01",
+        "type": "tab",
+        "label": "Baby Bed",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "053bcc1f87ed49b3",
+        "type": "tab",
+        "label": "Project CE NEXT GEN #3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ddc7bbca16cfa95d",
+        "type": "tab",
+        "label": "บันทึกข้อมูล",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "b273f36d01ddb408",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c512796db6044896",
+        "type": "ui_tab",
+        "name": "test",
+        "icon": "dashboard",
+        "order": 5,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "4bf93674057dfbec",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "5",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b7f79e11ad924939",
+        "type": "remote-config",
+        "name": "kaiDek",
+        "host": "localhost",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "odkdf77b3jdgpgjwylrnzuxol1mcayr2s3b7uo3hb3h87emk2diw7fp9wpbjsk2n",
+        "server": "nodered05.remote-red.com",
+        "region": "sg"
+    },
+    {
+        "id": "fdf790ea8f9b9116",
+        "type": "ui_tab",
+        "name": "Kaipum",
+        "icon": "dashboard",
+        "order": 6,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9d43430a4f0733f9",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "c512796db6044896",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c80a3cc0193bdf07",
+        "type": "ui_group",
+        "name": "control",
+        "tab": "fdf790ea8f9b9116",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "fb50d65d8c2fee59",
+        "type": "ui_group",
+        "name": "Sensor",
+        "tab": "fdf790ea8f9b9116",
+        "order": 2,
+        "disp": true,
+        "width": 17,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "12cc60af5764234e",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 1,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "c475719436216e0e",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 4,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "ee4450932ba71bd1",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 5,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "969f9af502469e68",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 9,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "ed71f6570b28fecf",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 10,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "c8af8c2875ef0c88",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 11,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "396b563b8f87002c",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 12,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "e85fc6692ecd7369",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 15,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "133dd3145c950ac9",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 16,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "18b7af558ee694b0",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 17,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "0592e6c40894bfab",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 18,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "7c5da4edde5857e6",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 19,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "5f405593b3f3b5ce",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 20,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "de89cc1f22aaccfe",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 23,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "3f8a1ebd783b0bec",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 24,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "6f784a5dabaaa35a",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 25,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "11e2e3fe0901d2cf",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 26,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "6742607404180728",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 27,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "86923012041d481a",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 28,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "5ccb18b77cda6e9a",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 30,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "4ca1c61348761e17",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 31,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "b9472aedfbdc9889",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 32,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "446e84257fb46a7e",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 33,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "2b534e58970ff898",
+        "type": "ui_spacer",
+        "z": "f34a12245daae0bb",
+        "name": "spacer",
+        "group": "fb50d65d8c2fee59",
+        "order": 34,
+        "width": 4,
+        "height": 1
+    },
+    {
+        "id": "cdb2ea0a31450840",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "4ac9711811589bab",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "COM7",
+        "serialbaud": "115200",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "8adc2a0e2c75c349",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "COM7",
+        "serialbaud": "115200",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": "1"
+    },
+    {
+        "id": "fd5820681d85df53",
+        "type": "remote-config",
+        "name": "Pedo",
+        "host": "localhost",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "4lh74iavsqcx98a27hvawz2azmqg1ib36g61a0ttxj89jbjefq7ga48dw8bbg62h",
+        "server": "nodered05.remote-red.com",
+        "region": "sg"
+    },
+    {
+        "id": "a892e38bb94df3c7",
+        "type": "serial-port",
+        "name": "ESP32_forCE",
+        "serialport": "COM13",
+        "serialbaud": "115200",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "cf0c8d03a347958c",
+        "type": "serial-port",
+        "name": "ESp_mic",
+        "serialport": "COM9",
+        "serialbaud": "115200",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "ui_tab_sf",
+        "type": "ui_tab",
+        "name": "Baby bed",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "grp_overview",
+        "type": "ui_group",
+        "name": "ภาพรวม",
+        "tab": "ui_tab_sf",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp_env",
+        "type": "ui_group",
+        "name": "สภาวะในเปลเด็ก",
+        "tab": "ui_tab_sf",
+        "order": 2,
+        "disp": true,
+        "width": 12,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp_soil",
+        "type": "ui_group",
+        "name": "ค่าแสงและอัตรการแกว่ง",
+        "tab": "ui_tab_sf",
+        "order": 6,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp_air",
+        "type": "ui_group",
+        "name": "การเคลื่อนไหวเด็กและเสียงเด็ก",
+        "tab": "ui_tab_sf",
+        "order": 5,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "grp_ctrl",
+        "type": "ui_group",
+        "name": "ควบคุม",
+        "tab": "ui_tab_sf",
+        "order": 4,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0eb49cf97c97cbb7",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d2031ba1e201b39c",
+        "type": "ui_group",
+        "name": "กล้อง",
+        "tab": "ui_tab_sf",
+        "order": 3,
+        "disp": true,
+        "width": 12,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5cefc56939ec0de3",
+        "type": "serial-port",
+        "name": "cam",
+        "serialport": "COM13",
+        "serialbaud": "115200",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "83e477b8d7f0e625",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "6f27c6a286edd57d",
+        "type": "ui_tab",
+        "name": "Earthquake",
+        "icon": "dashboard",
+        "order": 4,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "2f810da370d502de",
+        "type": "ui_group",
+        "name": "Control",
+        "tab": "6f27c6a286edd57d",
+        "order": 6,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "0568e1685f0b0c34",
+        "type": "ui_group",
+        "name": "Data",
+        "tab": "6f27c6a286edd57d",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "a57145f6e4326fc9",
+        "type": "ui_group",
+        "name": "Acceleration",
+        "tab": "6f27c6a286edd57d",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "7ebd66193b6a407e",
+        "type": "ui_group",
+        "name": "Gas",
+        "tab": "6f27c6a286edd57d",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "d7520889be92a113",
+        "type": "ui_group",
+        "name": "Humidity",
+        "tab": "6f27c6a286edd57d",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c56f72c8cc2ab5d2",
+        "type": "ui_group",
+        "name": "Temperature",
+        "tab": "6f27c6a286edd57d",
+        "order": 5,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3195c737cf97cc58",
+        "type": "influxdb",
+        "hostname": "127.0.0.1",
+        "port": "8086",
+        "protocol": "http",
+        "database": "database",
+        "name": "",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://influxdb:8086",
+        "timeout": "10",
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "642c6b3b759d81df",
+        "type": "ui_tab",
+        "name": "ui",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "0c59155f630d2494",
+        "type": "ui_group",
+        "name": "บันทึก",
+        "tab": "642c6b3b759d81df",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e7b58fd695281e9e",
+        "type": "remote-config",
+        "name": "Node-RED UI",
+        "host": "localhost",
+        "protocol": "http",
+        "port": "1880",
+        "baseurl": "/ui",
+        "instancehash": "izqxhmd6iwberjmpw5wz6ff88lynvgyvuoaf0r75b1ynrahxalnzbgs56d0hsct3",
+        "server": "nodered05.remote-red.com",
+        "region": "sg"
+    },
+    {
+        "id": "6d79fa92cd69683d",
+        "type": "influxdb",
+        "hostname": "127.0.0.1",
+        "port": 8086,
+        "protocol": "http",
+        "database": "database",
+        "name": "",
+        "usetls": false,
+        "tls": "",
+        "influxdbVersion": "2.0",
+        "url": "http://localhost:8086",
+        "timeout": 10,
+        "rejectUnauthorized": true
+    },
+    {
+        "id": "489db2f6b5b66584",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "96a28bbb72e41089",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "localhost",
+        "port": "3306",
+        "db": "student",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "c8db316fc46aaf40",
+        "type": "ui_tab",
+        "name": "Medical Records",
+        "icon": "dashboard",
+        "order": 7,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "19bfb56d82d66af6",
+        "type": "ui_group",
+        "name": "แสดงผล",
+        "tab": "642c6b3b759d81df",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "b11068d5e65f4121",
+        "type": "ui_tab",
+        "name": "tab",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9fc9aefe6a2bcc4a",
+        "type": "ui_group",
+        "name": "LOW-cortisal",
+        "tab": "b11068d5e65f4121",
+        "order": 1,
+        "disp": true,
+        "width": 5,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "33d73e80bebaf62a",
+        "type": "mqtt out",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/relay",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "4bf93674057dfbec",
+        "x": 390,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "61a147af4412a01c",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/Hum",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 620,
+        "wires": [
+            [
+                "8053e1c43497227e",
+                "1908fa55ced25040"
+            ]
+        ]
+    },
+    {
+        "id": "1908fa55ced25040",
+        "type": "function",
+        "z": "f34a12245daae0bb",
+        "name": "function 1",
+        "func": "const message = msg.payload;\n\nif (message > 70){\n    msg.HumLed1 = true\n    msg.HumLed2 = true\n    msg.HumLed3 = true\n}\nelse if (message > 50){\n    msg.HumLed1 = true\n    msg.HumLed2 = true\n    msg.HumLed3 = false\n}\nelse if (message > 30){\n    msg.HumLed1 = true\n    msg.HumLed2 = false\n    msg.HumLed3 = false\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 580,
+        "wires": [
+            [
+                "ab8597ddb5e2f213",
+                "107481a23de1f89a",
+                "6ce9b2031cafb523"
+            ]
+        ]
+    },
+    {
+        "id": "80e2ae075a015ef6",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/TDS",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 720,
+        "wires": [
+            [
+                "d16bf5c439f06b9f",
+                "b7581c01da0edb51"
+            ]
+        ]
+    },
+    {
+        "id": "b7581c01da0edb51",
+        "type": "function",
+        "z": "f34a12245daae0bb",
+        "name": "function 2",
+        "func": "var TDS = msg.payload\n\nif (TDS > 1000){\n    msg.payload = 6\n}\nelse if (TDS > 600){\n    msg.payload = 5\n}\nelse if (TDS > 300){\n    msg.payload = 4\n}\nelse if (TDS > 100){\n    msg.payload = 3\n}\nelse if (TDS > 50){\n    msg.payload = 2\n}\nelse if (TDS > 0){\n    msg.payload = 1\n}\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 760,
+        "wires": [
+            [
+                "ab57edf7c2ae7d7a",
+                "677dc736affaf8a5"
+            ]
+        ]
+    },
+    {
+        "id": "677dc736affaf8a5",
+        "type": "debug",
+        "z": "f34a12245daae0bb",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 760,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "84b94ef1d7bd68a1",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/EC",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 180,
+        "y": 820,
+        "wires": [
+            [
+                "f9e64504a839a1b7"
+            ]
+        ]
+    },
+    {
+        "id": "f9e64504a839a1b7",
+        "type": "function",
+        "z": "f34a12245daae0bb",
+        "name": "function 3",
+        "func": "msg.payload = \"ไม่ขุ่น\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 820,
+        "wires": [
+            [
+                "47e9531dcf0157ba"
+            ]
+        ]
+    },
+    {
+        "id": "b28282d82f0f77aa",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/temp",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 880,
+        "wires": [
+            [
+                "e74e076304212540",
+                "1b29e7e1d982ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "2c5c5cb70aa73a95",
+        "type": "function",
+        "z": "f34a12245daae0bb",
+        "name": "function 4",
+        "func": "let mph = msg.payload;\n\nmsg.payload = Number(mph.toFixed(2));\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 960,
+        "wires": [
+            [
+                "bf3d6d9cab6bb3ed"
+            ]
+        ]
+    },
+    {
+        "id": "29ac46d860ee176b",
+        "type": "inject",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 960,
+        "wires": [
+            [
+                "1b29e7e1d982ec8f"
+            ]
+        ]
+    },
+    {
+        "id": "0e6610ea8a392898",
+        "type": "mqtt out",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/saipan",
+        "qos": "1",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "4bf93674057dfbec",
+        "x": 960,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "19c5a68f28eb9483",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "kaipum/lux",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 460,
+        "wires": [
+            [
+                "2a1ef536e04fe4d3"
+            ]
+        ]
+    },
+    {
+        "id": "8622e76177e6357e",
+        "type": "mqtt in",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "topic": "opencv/detections",
+        "qos": "1",
+        "datatype": "auto",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 190,
+        "y": 1340,
+        "wires": [
+            [
+                "e56889dc6278ac9f",
+                "062444a518e65eb4"
+            ]
+        ]
+    },
+    {
+        "id": "0c371d155e71a2eb",
+        "type": "ui_button",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 11,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "left",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "curve",
+        "icon": "",
+        "payload": "left",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 750,
+        "y": 220,
+        "wires": [
+            [
+                "0e6610ea8a392898"
+            ]
+        ]
+    },
+    {
+        "id": "d1cdb44220daac1f",
+        "type": "ui_button",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 12,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "right",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "curve",
+        "icon": "",
+        "payload": "right",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 750,
+        "y": 260,
+        "wires": [
+            [
+                "0e6610ea8a392898"
+            ]
+        ]
+    },
+    {
+        "id": "9e90d0f6a5bc301f",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "LED",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "1on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "1off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 180,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "9a932cc353af7eca",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "ปั้มบน",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "2on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "2off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "ada74c95c9c02584",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "ปั้มล่าง",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "3on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "3off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 260,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "180c44a848daf1f0",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "Mode",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "Mon",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "Moff",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 500,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "8053e1c43497227e",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 3,
+        "width": 6,
+        "height": 3,
+        "name": "",
+        "label": "Humidity",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "card",
+        "style": true,
+        "font": "Courier,monospace",
+        "fontSize": "26",
+        "color": "#000000",
+        "x": 520,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "d16bf5c439f06b9f",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 13,
+        "width": 6,
+        "height": 3,
+        "name": "",
+        "label": "Water Quality",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "card",
+        "style": true,
+        "font": "Courier,monospace",
+        "fontSize": "26",
+        "color": "#000000",
+        "x": 540,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "47e9531dcf0157ba",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 21,
+        "width": 6,
+        "height": 3,
+        "name": "",
+        "label": "Water turbidity",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "card",
+        "style": true,
+        "font": "Courier,monospace",
+        "fontSize": "26",
+        "color": "#000000",
+        "x": 540,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "e74e076304212540",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 22,
+        "width": 6,
+        "height": 3,
+        "name": "",
+        "label": "Water Temp",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "card",
+        "style": true,
+        "font": "Courier,monospace",
+        "fontSize": "26",
+        "color": "#000000",
+        "x": 370,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "3fd2ceb4661b7a5e",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 35,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 850,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "804d4eee40f9f49b",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "c80a3cc0193bdf07",
+        "order": 10,
+        "width": 2,
+        "height": 1,
+        "name": "",
+        "label": "cam : ",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 590,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "2a1ef536e04fe4d3",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "fb50d65d8c2fee59",
+        "order": 29,
+        "width": 12,
+        "height": 3,
+        "name": "",
+        "label": "lux : ",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "card",
+        "style": true,
+        "font": "Courier,monospace",
+        "fontSize": "26",
+        "color": "#000000",
+        "x": 510,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "bf3d6d9cab6bb3ed",
+        "type": "ui_gauge",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "group": "fb50d65d8c2fee59",
+        "order": 2,
+        "width": 6,
+        "height": 6,
+        "gtype": "gage",
+        "title": "PH",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "14",
+        "colors": [
+            "#00ffee",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "card",
+        "x": 710,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "956e1f618a3e671b",
+        "type": "ui_toast",
+        "z": "f34a12245daae0bb",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "",
+        "x": 850,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "e56889dc6278ac9f",
+        "type": "ui_toast",
+        "z": "f34a12245daae0bb",
+        "position": "top right",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "",
+        "x": 470,
+        "y": 1440,
+        "wires": []
+    },
+    {
+        "id": "0d9b88038a3c4ea0",
+        "type": "ui_template",
+        "z": "f34a12245daae0bb",
+        "group": "c80a3cc0193bdf07",
+        "name": "",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    .curve{\n        background-color: lightblue !important;\n        border-radius: 240px !important;\n        opacity: 0.8 !important;\n        color: black !important;\n    }\n    .md-button {\n        border-radius: 16px !important;\n    }\n    .card {\n    background-color: lightblue !important;\n    /* background: #fff; */\n    /* padding: 20px !important; */\n    /* margin: 10px !important; */\n    border-radius: 8px !important;\n    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;\n    text-align: center !important;\n    /* flex: 1; */\n    /* min-width: 150px !important; */\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 340,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ab57edf7c2ae7d7a",
+        "type": "ui_led2",
+        "z": "f34a12245daae0bb",
+        "order": 14,
+        "group": "fb50d65d8c2fee59",
+        "width": 3,
+        "height": 3,
+        "label": "",
+        "property": "payload",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#00fbff",
+                "value": "1",
+                "valueType": "num"
+            },
+            {
+                "color": "#00aaff",
+                "value": "2",
+                "valueType": "num"
+            },
+            {
+                "color": "#0055ff",
+                "value": "3",
+                "valueType": "num"
+            },
+            {
+                "color": "#ae00ff",
+                "value": "4",
+                "valueType": "num"
+            },
+            {
+                "color": "#ff7b00",
+                "value": "5",
+                "valueType": "num"
+            },
+            {
+                "color": "#ff0000",
+                "value": "6",
+                "valueType": "num"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 750,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "ab8597ddb5e2f213",
+        "type": "ui_led2",
+        "z": "f34a12245daae0bb",
+        "order": 6,
+        "group": "fb50d65d8c2fee59",
+        "width": 1,
+        "height": 1,
+        "label": "",
+        "property": "HumLed1",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#c7c7c7",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#00fffb",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": false,
+        "name": "",
+        "x": 690,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "107481a23de1f89a",
+        "type": "ui_led2",
+        "z": "f34a12245daae0bb",
+        "order": 7,
+        "group": "fb50d65d8c2fee59",
+        "width": 1,
+        "height": 1,
+        "label": "",
+        "property": "HumLed2",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#c7c7c7",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#00fffb",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 690,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "6ce9b2031cafb523",
+        "type": "ui_led2",
+        "z": "f34a12245daae0bb",
+        "order": 8,
+        "group": "fb50d65d8c2fee59",
+        "width": 1,
+        "height": 1,
+        "label": "",
+        "property": "HumLed3",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#c7c7c7",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#00fffb",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "",
+        "x": 690,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "1b29e7e1d982ec8f",
+        "type": "random",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "low": "6.8",
+        "high": "7.2",
+        "inte": "false",
+        "property": "payload",
+        "x": 360,
+        "y": 960,
+        "wires": [
+            [
+                "2c5c5cb70aa73a95"
+            ]
+        ]
+    },
+    {
+        "id": "7fbedc04329aa8a1",
+        "type": "remote-access",
+        "z": "f34a12245daae0bb",
+        "confignode": "b7f79e11ad924939",
+        "name": "",
+        "verbose": 0,
+        "x": 180,
+        "y": 60,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "d2e777f6f8e7502c",
+        "type": "ui_text",
+        "z": "f34a12245daae0bb",
+        "group": "c80a3cc0193bdf07",
+        "order": 13,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "e5fce2d807fe252c",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "AB",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "4on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "4off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 300,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "db4f9e52c01e6df4",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "PH+",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "5on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "5off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 340,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "dad74566c8d4d18b",
+        "type": "ui_switch",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "label": "PH-",
+        "tooltip": "",
+        "group": "c80a3cc0193bdf07",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "6on",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "6off",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 170,
+        "y": 380,
+        "wires": [
+            [
+                "33d73e80bebaf62a"
+            ]
+        ]
+    },
+    {
+        "id": "062444a518e65eb4",
+        "type": "function",
+        "z": "f34a12245daae0bb",
+        "name": "function 5",
+        "func": "var message = {\n    \"title\": \"kaisuk\",\n    \"body\" : msg.payload\n};\n\nmsg.payload = message;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 1340,
+        "wires": [
+            [
+                "dbd950db765062e0"
+            ]
+        ]
+    },
+    {
+        "id": "a588b64d2a5655b8",
+        "type": "inject",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"title\":\"kaisuk\",\"body\":\"wasdeeja\"}",
+        "payloadType": "json",
+        "x": 330,
+        "y": 1180,
+        "wires": [
+            [
+                "dbd950db765062e0"
+            ]
+        ]
+    },
+    {
+        "id": "dbd950db765062e0",
+        "type": "remote-question",
+        "z": "f34a12245daae0bb",
+        "confignode": "b7f79e11ad924939",
+        "name": "",
+        "questionTitle": "payload.title",
+        "questionTitleType": "msg",
+        "questionBody": "payload.body",
+        "questionSound": "default",
+        "questionSoundComputed": "payload.sound",
+        "questionSoundComputedType": "msg",
+        "questionBodyType": "msg",
+        "questionAnswerOne": "ok",
+        "questionAnswerOneType": "str",
+        "questionAnswerOneValue": "false",
+        "questionAnswerOneValueType": "bool",
+        "questionAnswerTwo": "",
+        "questionAnswerTwoType": "str",
+        "questionAnswerTwoValue": "true",
+        "questionAnswerTwoValueType": "bool",
+        "questionAnswerThree": "",
+        "questionAnswerThreeType": "str",
+        "questionAnswerThreeValue": "true",
+        "questionAnswerThreeValueType": "bool",
+        "x": 660,
+        "y": 1340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b69641fac16fd2d3",
+        "type": "inject",
+        "z": "f34a12245daae0bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "hello",
+        "payloadType": "str",
+        "x": 230,
+        "y": 1280,
+        "wires": [
+            [
+                "062444a518e65eb4"
+            ]
+        ]
+    },
+    {
+        "id": "0369a6e41aacc347",
+        "type": "ui_audio",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "voice": "Microsoft Dena Online (Natural) - Dutch (Belgium)",
+        "always": true,
+        "x": 860,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "a203e41177a1b92f",
+        "type": "file in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "filename": "C:/Users/porkl/OneDrive/Documents/rutud.mp3",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 580,
+        "y": 160,
+        "wires": [
+            [
+                "0369a6e41aacc347"
+            ]
+        ]
+    },
+    {
+        "id": "473ac8442364f33b",
+        "type": "ui_button",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "rutud",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 310,
+        "y": 160,
+        "wires": [
+            [
+                "a203e41177a1b92f"
+            ]
+        ]
+    },
+    {
+        "id": "90278640e3fc42d4",
+        "type": "ui_audio",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "voice": "Microsoft Dena Online (Natural) - Dutch (Belgium)",
+        "always": true,
+        "x": 860,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "e421cb235565dc02",
+        "type": "file in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "filename": "C:/Users/porkl/OneDrive/Documents/kongjai.mp3",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 590,
+        "y": 200,
+        "wires": [
+            [
+                "90278640e3fc42d4"
+            ]
+        ]
+    },
+    {
+        "id": "693c2510e14387a8",
+        "type": "ui_button",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "kongjai",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 320,
+        "y": 200,
+        "wires": [
+            [
+                "e421cb235565dc02"
+            ]
+        ]
+    },
+    {
+        "id": "ac5556173d4d5ae3",
+        "type": "ui_audio",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "voice": "Microsoft Dena Online (Natural) - Dutch (Belgium)",
+        "always": true,
+        "x": 860,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "64c962780168be4b",
+        "type": "file in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "filename": "C:/Users/porkl/OneDrive/Documents/rakfather.mp3",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 590,
+        "y": 240,
+        "wires": [
+            [
+                "ac5556173d4d5ae3"
+            ]
+        ]
+    },
+    {
+        "id": "bc32212be33da2d0",
+        "type": "ui_button",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "rakfather",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 320,
+        "y": 240,
+        "wires": [
+            [
+                "64c962780168be4b"
+            ]
+        ]
+    },
+    {
+        "id": "eb55e4f254307d1e",
+        "type": "ui_button",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "1",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "Butt",
+        "icon": "",
+        "payload": "a",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 310,
+        "y": 280,
+        "wires": [
+            [
+                "3fc0edb313536f42"
+            ]
+        ]
+    },
+    {
+        "id": "99d1639cfea0d4db",
+        "type": "ui_button",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "0",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "d",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 310,
+        "y": 320,
+        "wires": [
+            [
+                "3fc0edb313536f42"
+            ]
+        ]
+    },
+    {
+        "id": "0f06ac00a8142813",
+        "type": "debug",
+        "z": "39095bad0ff0fbfa",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 680,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "accbd688e6b30d20",
+        "type": "inject",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "hello",
+        "payloadType": "str",
+        "x": 310,
+        "y": 420,
+        "wires": [
+            [
+                "e4dc66988c97e94b"
+            ]
+        ]
+    },
+    {
+        "id": "5c2ee308a847ef2a",
+        "type": "serial out",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "serial": "5cefc56939ec0de3",
+        "x": 710,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "3fc0edb313536f42",
+        "type": "function",
+        "z": "39095bad0ff0fbfa",
+        "name": "function 6",
+        "func": "msg.payload += \"\\n\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 280,
+        "wires": [
+            [
+                "5c2ee308a847ef2a"
+            ]
+        ]
+    },
+    {
+        "id": "2eba410cda08113b",
+        "type": "keypress",
+        "z": "39095bad0ff0fbfa",
+        "key": "a",
+        "x": 140,
+        "y": 280,
+        "wires": [
+            [
+                "eb55e4f254307d1e",
+                "0f06ac00a8142813"
+            ]
+        ]
+    },
+    {
+        "id": "74b43a51171598ab",
+        "type": "keypress",
+        "z": "39095bad0ff0fbfa",
+        "key": "d",
+        "x": 140,
+        "y": 320,
+        "wires": [
+            [
+                "99d1639cfea0d4db",
+                "0f06ac00a8142813"
+            ]
+        ]
+    },
+    {
+        "id": "1b5205822b4dc29b",
+        "type": "ui_switch",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "label": "switch",
+        "tooltip": "",
+        "group": "9d43430a4f0733f9",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "topic",
+        "topicType": "msg",
+        "style": "",
+        "onvalue": "d",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "a",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "Butt",
+        "x": 310,
+        "y": 360,
+        "wires": [
+            [
+                "3fc0edb313536f42",
+                "e4dc66988c97e94b"
+            ]
+        ]
+    },
+    {
+        "id": "e4dc66988c97e94b",
+        "type": "mqtt out",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "topic": "mqtt/recive",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "4bf93674057dfbec",
+        "x": 730,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "e805bf22b7bd4cce",
+        "type": "ui_template",
+        "z": "39095bad0ff0fbfa",
+        "group": "c80a3cc0193bdf07",
+        "name": "pre_CENEXTGEN3",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    #Butt.on{\n        background-color : green !important;\n    }\n    #Butt.off{\n        background-color : red !important;\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 150,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a19b67267da4ab47",
+        "type": "mqtt in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "topic": "topic/send",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 500,
+        "wires": [
+            [
+                "2d75f29f1790c6a8"
+            ]
+        ]
+    },
+    {
+        "id": "2d75f29f1790c6a8",
+        "type": "switch",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "took",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 570,
+        "y": 520,
+        "wires": [
+            [
+                "6772b0124bb51216"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "6772b0124bb51216",
+        "type": "file in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "filename": "C:/Users/porkl/OneDrive/Documents/sao.mp3",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 860,
+        "y": 520,
+        "wires": [
+            [
+                "87839e0112d15a22"
+            ]
+        ]
+    },
+    {
+        "id": "87839e0112d15a22",
+        "type": "ui_audio",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "voice": "Microsoft Dena Online (Natural) - Dutch (Belgium)",
+        "always": true,
+        "x": 1140,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "4554adeeba13465f",
+        "type": "mqtt in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "topic": "topic/laser",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 240,
+        "y": 640,
+        "wires": [
+            [
+                "ed05f327b2058805",
+                "b7630e8e06bb420b",
+                "1da6e83b717d4250"
+            ]
+        ]
+    },
+    {
+        "id": "ed05f327b2058805",
+        "type": "switch",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lte",
+                "v": "200",
+                "vt": "num"
+            },
+            {
+                "t": "eq",
+                "v": "",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 450,
+        "y": 640,
+        "wires": [
+            [
+                "921fcecc1a2e9877"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "a258e1ec668efe9e",
+        "type": "file in",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "filename": "C:/Users/porkl/OneDrive/Documents/rakfather.mp3",
+        "filenameType": "str",
+        "format": "",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 930,
+        "y": 640,
+        "wires": [
+            [
+                "f5619da5fbaa2234"
+            ]
+        ]
+    },
+    {
+        "id": "f5619da5fbaa2234",
+        "type": "ui_audio",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "group": "9d43430a4f0733f9",
+        "voice": "Microsoft Dena Online (Natural) - Dutch (Belgium)",
+        "always": true,
+        "x": 1200,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "b7630e8e06bb420b",
+        "type": "debug",
+        "z": "39095bad0ff0fbfa",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 490,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "5194f36e5d6ef6a0",
+        "type": "trigger",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "op1": "1",
+        "op2": "0",
+        "op1type": "str",
+        "op2type": "str",
+        "duration": "3",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 360,
+        "y": 800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "921fcecc1a2e9877",
+        "type": "delay",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "5",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "3",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 640,
+        "y": 640,
+        "wires": [
+            [
+                "a258e1ec668efe9e"
+            ]
+        ]
+    },
+    {
+        "id": "1da6e83b717d4250",
+        "type": "ui_text",
+        "z": "39095bad0ff0fbfa",
+        "group": "9d43430a4f0733f9",
+        "order": 11,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "light[Value]",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 510,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "87196db530ca972e",
+        "type": "ui_slider",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "group": "9d43430a4f0733f9",
+        "order": 12,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": "255",
+        "step": "5",
+        "className": "",
+        "x": 550,
+        "y": 840,
+        "wires": [
+            [
+                "4b9370419c33e941"
+            ]
+        ]
+    },
+    {
+        "id": "4b9370419c33e941",
+        "type": "mqtt out",
+        "z": "39095bad0ff0fbfa",
+        "name": "",
+        "topic": "topic/light",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "4bf93674057dfbec",
+        "x": 720,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_sensors",
+        "type": "mqtt in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/pir",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "0eb49cf97c97cbb7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 840,
+        "y": 340,
+        "wires": [
+            [
+                "chart_mq2",
+                "txt_mq2"
+            ]
+        ]
+    },
+    {
+        "id": "txt_overview",
+        "type": "ui_text",
+        "z": "f000aa00b15a9e01",
+        "group": "grp_overview",
+        "order": 1,
+        "width": 12,
+        "height": 1,
+        "name": "Snapshot",
+        "label": "ค่าที่แสดงผล",
+        "format": "{{msg.payload.temp|number:1}} °C | {{msg.payload.humid|number:0}} %RH | Soil {{msg.payload.soil_pct}}% | Light {{msg.payload.light_pct}}% | MQ2 {{msg.payload.mq2_raw}}",
+        "layout": "row-spread",
+        "className": "edge",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1020,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "g_temp",
+        "type": "ui_gauge",
+        "z": "f000aa00b15a9e01",
+        "name": "อุณหภูมิ (°C)",
+        "group": "grp_env",
+        "order": 1,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "อุณหภูมิ (°C)",
+        "label": "°C",
+        "format": "{{value | number:1}}",
+        "min": 0,
+        "max": "60",
+        "colors": [
+            "#00bcd4",
+            "#93d14f",
+            "#f44336"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "edge",
+        "x": 1190,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "g_humid",
+        "type": "ui_gauge",
+        "z": "f000aa00b15a9e01",
+        "name": "ความชื้น (%RH)",
+        "group": "grp_env",
+        "order": 2,
+        "width": 6,
+        "height": 4,
+        "gtype": "gage",
+        "title": "ความชื้น (%RH)",
+        "label": "%",
+        "format": "{{value  | number:0}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#fdd835",
+            "#42a5f5",
+            "#1565c0"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "edge",
+        "x": 1200,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "chart_temp_humid",
+        "type": "ui_chart",
+        "z": "f000aa00b15a9e01",
+        "name": "อุณหภูมิและความชื้น (ในระยะเวลา 1 ชม.)",
+        "group": "grp_env",
+        "order": 3,
+        "width": 12,
+        "height": 4,
+        "label": "อุณหภูมิและความชื้น (ในระยะเวลา 1 ชม.)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "Waiting...",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#ff7043",
+            "#42a5f5",
+            "#66bb6a",
+            "#ab47bc",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "edge",
+        "x": 1250,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "g_soil",
+        "type": "ui_gauge",
+        "z": "f000aa00b15a9e01",
+        "name": "อัตราการแกว่งเปลเด็ก ( °)",
+        "group": "grp_soil",
+        "order": 1,
+        "width": 6,
+        "height": 4,
+        "gtype": "donut",
+        "title": "อัตราการแกว่งเปลเด็ก ( °)",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "10",
+        "colors": [
+            "#9ccc65",
+            "#66bb6a",
+            "#2e7d32"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "edge",
+        "x": 1210,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "chart_soil_light",
+        "type": "ui_chart",
+        "z": "f000aa00b15a9e01",
+        "name": "ค่าแสงและอัตราการแกว่ง (ระยะเวลา 1 ชม.)",
+        "group": "grp_soil",
+        "order": 3,
+        "width": 12,
+        "height": 3,
+        "label": "ค่าแสงและอัตราการแกว่ง (ระยะเวลา 1 ชม.)",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#4db6ac",
+            "#ffa726",
+            "#8d6e63",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "edge",
+        "x": 1240,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "chart_mq2",
+        "type": "ui_chart",
+        "z": "f000aa00b15a9e01",
+        "name": "อัตราการเคลื่อนไหว (ในระยะเวลา 1 ชม.)",
+        "group": "grp_air",
+        "order": 3,
+        "width": 12,
+        "height": 3,
+        "label": "อัตราการเคลื่อนไหว (ในระยะเวลา 1 ชม.)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": "1",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#ef5350",
+            "#66bb6a",
+            "#42a5f5",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "edge",
+        "x": 1230,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "g_tank",
+        "type": "ui_gauge",
+        "z": "f000aa00b15a9e01",
+        "name": "ค่าแก๊ส ( %)",
+        "group": "grp_soil",
+        "order": 2,
+        "width": 6,
+        "height": 4,
+        "gtype": "donut",
+        "title": "ค่าแก๊ส ",
+        "label": "",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "10",
+        "colors": [
+            "#26a69a",
+            "#42a5f5",
+            "#1e88e5"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "edge",
+        "x": 1150,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "ui_sw_fan",
+        "type": "ui_switch",
+        "z": "f000aa00b15a9e01",
+        "name": "แกว่งเปล",
+        "label": "แกว่งเปล",
+        "tooltip": "",
+        "group": "grp_ctrl",
+        "order": 1,
+        "width": 3,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "on",
+        "onvalueType": "str",
+        "onicon": "fa-asterisk",
+        "oncolor": "#26a69a",
+        "offvalue": "off",
+        "offvalueType": "str",
+        "officon": "fa-asterisk",
+        "offcolor": "#78909c",
+        "animate": true,
+        "className": "edge",
+        "x": 880,
+        "y": 580,
+        "wires": [
+            [
+                "7c509fd9e9610033"
+            ]
+        ]
+    },
+    {
+        "id": "ui_sw_light",
+        "type": "ui_switch",
+        "z": "f000aa00b15a9e01",
+        "name": "แสงไฟ",
+        "label": "แสงไฟ",
+        "tooltip": "",
+        "group": "grp_ctrl",
+        "order": 2,
+        "width": 3,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "on",
+        "onvalueType": "str",
+        "onicon": "fa-lightbulb-o",
+        "oncolor": "#ffb300",
+        "offvalue": "off",
+        "offvalueType": "str",
+        "officon": "fa-lightbulb-o",
+        "offcolor": "#78909c",
+        "animate": true,
+        "className": "edge",
+        "x": 870,
+        "y": 520,
+        "wires": [
+            [
+                "223aab9dee437860"
+            ]
+        ]
+    },
+    {
+        "id": "e8e66f4981339ba8",
+        "type": "function",
+        "z": "f000aa00b15a9e01",
+        "name": "ส่งค่าLINE BOT",
+        "func": "\nconst MY_LINE_ID = \"Cf6f540ebd976a869729ed4f54051a9b1\"; // 🚨 ใส่ LINE User ID ของคุณ\nconst LINE_CHANNEL_TOKEN = \"Bearer qLLHEG472Ssc193fKzehJBb4K1YJJxWgilSeqcQ5buRei7eEvb/I5fbWUDLsf7JAPfkHfAWw06H+7S/zboRox7LGoeOMSvsM9iZQoiZuRPrAIafy7upxKCMlE+1QBK368PNxFonuqGtUny7G/ygmjwdB04t89/1O/w1cDnyilFU=\"; // 🚨 ใส่ Token ที่คัดลอกจาก LINE Dev Console (ต้องมี \"Bearer \" นำหน้า)\n// ===================================================\n\n// (1) ดึงข้อมูล Sensor\nvar data = msg.payload;\nflow.set(\"latestData\", data); // บันทึกข้อมูลให้ Flow B\n\n// (2) สร้างข้อความแจ้งเตือน (สำหรับ LINE)\nvar alertMessage = \"\";\n\n// (3) สร้าง \"คำสั่ง\" ที่จะส่งกลับ (สำหรับ MQTT)\n// (สำคัญ: ดึงสถานะเดิมมา, ถ้าไม่มี ให้เป็น 0)\nvar lastCmd = flow.get(\"lastCommand\") || { \"pump1\": 0, \"pump2\": 0, \"fan\": 0, \"light\": 0 };\nvar command = JSON.parse(JSON.stringify(lastCmd)); // Deep copy\n\n// --- (4) กฎการตัดสินใจ (AI Logic) ---\nif (data.flame == 0) {\n    alertMessage = \"🚨🚨🚨 ฉุกเฉินสูงสุด! 🚨🚨🚨\\nตรวจพบเปลวไฟในโรงเรือน! สั่งปิดระบบทั้งหมด!\";\n    command = {\"pump1\": 0, \"pump2\": 0, \"fan\": 0, \"light\": 0 };\n} \n// (E-Nose Rule - ใช้ MQ-2 แทน)\nelse if (data.mq2_raw > 1500 && data.humid > 90) {\n    alertMessage = \"⚠️ E-Nose แจ้งเตือน ⚠️\\nตรวจพบค่าควัน/แก๊สสูง + ความชื้นสูง (เสี่ยงเชื้อรา)\\nกำลังสั่งเปิดพัดลมระบายอากาศ\";\n    command.fan = 1;\n} \nelse if (data.temp > 33.0) {\n    alertMessage = \"☀️ แจ้งเตือนอุณหภูมิ ☀️\\nอุณหภูมิสูงเกิน 33°C (ปัจจุบัน: \" + data.temp + \"°C)\\nกำลังสั่งเปิดพัดลมระบายอากาศ\";\n    command.fan = 1;\n}\n// (UV Rule)\nelse if (data.uv_raw > 2000) { // (ต้องปรับค่า 2000 นี้ให้เหมาะกับ Sensor จริง)\n     alertMessage = \"☀️ แจ้งเตือน UV ☀️\\nตรวจพบรังสี UV สูงผิดปกติ (ค่า: \" + data.uv_raw + \")! อาจเป็นอันตรายต่อพืช/คน\";\n}\n\n// (ข) กฎสำหรับ \"ปิด\" อุปกรณ์ (แยกต่างหาก)\nif (data.temp < 30.0 && data.humid < 80 && data.flame == 1) {\n    command.fan = 0; // ปิดพัดลมเมื่ออากาศเย็น (และไม่ไฟไหม้)\n}\n// ... (จบ Logic) ...\n\n// (5) บันทึกสถานะคำสั่งล่าสุด\nflow.set(\"lastCommand\", command);\n\n// --- (6) สร้าง message 2 ชุด --- \n\n// msg1: สำหรับส่ง LINE (Output 1)\nvar msg1 = null; \nif (alertMessage !== \"\") {\n    msg1 = {\n        \"url\": \"https://api.line.me/v2/bot/message/push\",\n        \"method\": \"POST\",\n        \"headers\": {\n            \"Content-Type\": \"application/json\",\n            \"Authorization\": LINE_CHANNEL_TOKEN\n        },\n        \"payload\": {\n            \"to\": MY_LINE_ID,\n            \"messages\": [{ \"type\": \"text\", \"text\": alertMessage }]\n        }\n    };\n}\n\n// msg2: สำหรับส่งคำสั่งไป MQTT (Output 2)\nvar msg2 = {\n    payload: command \n};\n\n// คืนค่า msg 2 อัน ออกไป 2 ขา\nreturn [ msg1, msg2 ];",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d442dfcb9e9ea5b7",
+        "type": "http request",
+        "z": "f000aa00b15a9e01",
+        "name": "ส่ง LINE แจ้งเตือน",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "https://api.line.me/v2/bot/message/push",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 930,
+        "y": 60,
+        "wires": [
+            [
+                "162a153d232fd45d"
+            ]
+        ]
+    },
+    {
+        "id": "11470788feeb0405",
+        "type": "ui_slider",
+        "z": "f000aa00b15a9e01",
+        "name": "ความเร็วการแกว่ง",
+        "label": "ความเร็วการแกว่ง",
+        "tooltip": "",
+        "group": "grp_ctrl",
+        "order": 3,
+        "width": 6,
+        "height": 1,
+        "passthru": true,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": "1",
+        "max": "5",
+        "step": 1,
+        "className": "edge",
+        "x": 600,
+        "y": 300,
+        "wires": [
+            [
+                "chart_soil_light",
+                "g_soil",
+                "31813a30738b0e2d"
+            ]
+        ]
+    },
+    {
+        "id": "162a153d232fd45d",
+        "type": "mqtt out",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/ipr",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0eb49cf97c97cbb7",
+        "x": 1190,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "11754e37c73f2627",
+        "type": "http request",
+        "z": "f000aa00b15a9e01",
+        "name": "รับข้อความ Line",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "/line-bot",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 180,
+        "y": 700,
+        "wires": [
+            [
+                "a5c4858d03436d70",
+                "b225ad70bffc3c5e"
+            ]
+        ]
+    },
+    {
+        "id": "a5c4858d03436d70",
+        "type": "http response",
+        "z": "f000aa00b15a9e01",
+        "name": "respoonse",
+        "statusCode": "200",
+        "headers": {},
+        "x": 530,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "b225ad70bffc3c5e",
+        "type": "json",
+        "z": "f000aa00b15a9e01",
+        "name": "Parse JSON",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 250,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d45e2d390f22a703",
+        "type": "function",
+        "z": "f000aa00b15a9e01",
+        "name": "function 2",
+        "func": "// Debug: แสดงข้อมูลที่ได้รับ\nnode.warn(\"=== Get First Event Debug ===\");\nnode.warn(\"msg.payload type: \" + typeof msg.payload);\n\n// ถ้า payload เป็น string → parse\nif (typeof msg.payload === \"string\") {\n    node.warn(\"Payload is string, parsing...\");\n    try {\n        msg.payload = JSON.parse(msg.payload);\n    } catch (e) {\n        node.error(\"JSON parse failed: \" + e.message);\n        return null;\n    }\n}\n\n// แสดง keys ใน payload\nif (msg.payload && typeof msg.payload === \"object\") {\n    node.warn(\"Keys in payload: \" + Object.keys(msg.payload).join(\", \"));\n}\n\n// ตรวจสอบ events\nif (!msg.payload) {\n    node.error(\"msg.payload is null/undefined\");\n    return null;\n}\n\nif (!msg.payload.events) {\n    node.error(\"No 'events' property. Available keys: \" + Object.keys(msg.payload).join(\", \"));\n    return null;\n}\n\nif (!Array.isArray(msg.payload.events)) {\n    node.error(\"'events' is not an array\");\n    return null;\n}\n\nif (msg.payload.events.length === 0) {\n    node.error(\"'events' array is empty\");\n    return null;\n}\n\n// ดึง event แรก\nvar event = msg.payload.events[0];\nnode.warn(\"✅ Got event type: \" + event.type);\nmsg.payload = event;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "7c509fd9e9610033",
+        "type": "mqtt out",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/servo",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0eb49cf97c97cbb7",
+        "x": 1120,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "44c92731f77e2c8b",
+        "type": "mqtt in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/temp",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0eb49cf97c97cbb7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 850,
+        "y": 120,
+        "wires": [
+            [
+                "g_temp",
+                "txt_overview",
+                "chart_temp_humid"
+            ]
+        ]
+    },
+    {
+        "id": "7b9647a9342949fe",
+        "type": "mqtt in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/gas",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0eb49cf97c97cbb7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 850,
+        "y": 440,
+        "wires": [
+            [
+                "g_tank"
+            ]
+        ]
+    },
+    {
+        "id": "adcb6a5c0f6a8cac",
+        "type": "mqtt in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/hum",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0eb49cf97c97cbb7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 830,
+        "y": 180,
+        "wires": [
+            [
+                "g_humid",
+                "txt_overview",
+                "chart_temp_humid"
+            ]
+        ]
+    },
+    {
+        "id": "ab3840adf884ce04",
+        "type": "mqtt in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/servo",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0eb49cf97c97cbb7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 830,
+        "y": 260,
+        "wires": [
+            [
+                "g_soil",
+                "txt_overview",
+                "chart_soil_light"
+            ]
+        ]
+    },
+    {
+        "id": "4c1e643c49e4fbb1",
+        "type": "serial in",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "serial": "5cefc56939ec0de3",
+        "x": 870,
+        "y": 680,
+        "wires": [
+            [
+                "chart_mq2",
+                "aa78f4d43b8df296"
+            ]
+        ]
+    },
+    {
+        "id": "223aab9dee437860",
+        "type": "mqtt out",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/light",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0eb49cf97c97cbb7",
+        "x": 1110,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "aa78f4d43b8df296",
+        "type": "ui_gauge",
+        "z": "f000aa00b15a9e01",
+        "name": "เสียง",
+        "group": "grp_air",
+        "order": 2,
+        "width": 7,
+        "height": 3,
+        "gtype": "donut",
+        "title": "ระดับเสียง",
+        "label": "units",
+        "format": "{{value}} Db",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "edge",
+        "x": 1110,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "txt_mq2",
+        "type": "ui_text",
+        "z": "f000aa00b15a9e01",
+        "group": "grp_air",
+        "order": 1,
+        "width": 5,
+        "height": 3,
+        "name": "การหลับ",
+        "label": "การหลับ:",
+        "format": "{{value}}",
+        "layout": "row-center",
+        "className": "edge",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "x": 1160,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "31813a30738b0e2d",
+        "type": "mqtt out",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "topic": "Group5/speed",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0eb49cf97c97cbb7",
+        "x": 700,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "3bd8ece3244ba55e",
+        "type": "remote-access",
+        "z": "f000aa00b15a9e01",
+        "confignode": "",
+        "name": "",
+        "verbose": 0,
+        "x": 220,
+        "y": 380,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "d45ea4df892b9f4f",
+        "type": "remote-notification",
+        "z": "f000aa00b15a9e01",
+        "confignode": "",
+        "name": "",
+        "notificationTitle": "payload.title",
+        "notificationTitleType": "msg",
+        "notificationBody": "payload.body",
+        "notificationBodyType": "msg",
+        "notificationSound": "default",
+        "notificationSoundComputed": "payload.sound",
+        "notificationSoundComputedType": "msg",
+        "output": 1,
+        "x": 1590,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "092f97d3289a575c",
+        "type": "function",
+        "z": "f000aa00b15a9e01",
+        "name": "function 1",
+        "func": "var message = {\n    \"title\": \"เด็กตกเตียง\",\n    \"body\" : \"มาดูเร็วๆ 🫨🫨🫨\"\n};\n\nmsg.payload = message;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1420,
+        "y": 580,
+        "wires": [
+            [
+                "d45ea4df892b9f4f"
+            ]
+        ]
+    },
+    {
+        "id": "934ce451410bd8b8",
+        "type": "inject",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "str",
+        "x": 1290,
+        "y": 580,
+        "wires": [
+            [
+                "092f97d3289a575c"
+            ]
+        ]
+    },
+    {
+        "id": "4b636b3ac7b1e63c",
+        "type": "ui_template",
+        "z": "f000aa00b15a9e01",
+        "group": "c80a3cc0193bdf07",
+        "name": "pre_CENEXTGEN3",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    body{\n        background-image: url(\"/bed.png\") !important ;\n        background-size: 33% !important ;\n        background-repeat: no-repeat;\n        background-position: center;\n    }\n\n    ui-card-panel{\n        border-radius: 12px !important;\n        background-image: url('/images/bed.png') !important;\n        height : auto !important;\n        width : auto !important;\n    }\n    .edge{\n        border-radius: 12px !important;\n        background-color : #000000 !important;\n    }\n</style>\n\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 1370,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8d4390db0d9d623a",
+        "type": "ui_webcam",
+        "z": "f000aa00b15a9e01",
+        "name": "",
+        "group": "d2031ba1e201b39c",
+        "order": 1,
+        "width": 12,
+        "height": 4,
+        "countdown": false,
+        "autoStart": false,
+        "hideCaptureButton": false,
+        "showImage": "2",
+        "mirror": true,
+        "format": "png",
+        "x": 760,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a9d185785838afec",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/MMI",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 100,
+        "wires": [
+            [
+                "a43dd1e9ae852b39",
+                "15633dd41d8a9a59"
+            ]
+        ]
+    },
+    {
+        "id": "80d0980062acf7c5",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/ACC",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 180,
+        "wires": [
+            [
+                "a52985a8cf6ca494",
+                "8da153c7379a2557",
+                "a073ed8de79bcf95"
+            ]
+        ]
+    },
+    {
+        "id": "8d0c03f69229b257",
+        "type": "ui_button",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "2f810da370d502de",
+        "order": 2,
+        "width": 6,
+        "height": 2,
+        "passthru": false,
+        "label": "OFF",
+        "tooltip": "off",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "OFF",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 310,
+        "y": 760,
+        "wires": [
+            [
+                "51309baab4b7780d"
+            ]
+        ]
+    },
+    {
+        "id": "51309baab4b7780d",
+        "type": "mqtt out",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4",
+        "qos": "2",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "83e477b8d7f0e625",
+        "x": 750,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "a43dd1e9ae852b39",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "0568e1685f0b0c34",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Perceived Shaking",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "8da153c7379a2557",
+        "type": "ui_chart",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "a57145f6e4326fc9",
+        "order": 2,
+        "width": 6,
+        "height": 6,
+        "label": "Acceleration",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "150",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 710,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "15633dd41d8a9a59",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Level",
+        "func": "let str = msg.payload;\nif(str == \"No Felt\")\n{\n    msg.payload = 1;\n}\nelse if(str == \"Weak\")\n{\n    msg.payload = 3;\n}\nelse if(str == \"Light\")\n{\n    msg.payload = 4;\n}\nelse if(str == \"Moderate\")\n{\n    msg.payload = 5;\n}\nelse if(str == \"Strong\")\n{\n    msg.payload = 6;\n}\nelse if(str == \"Very Strong\")\n{\n    msg.payload = 7;\n}\nelse if(str == \"Severe\")\n{\n    msg.payload = 8;\n}\nelse if(str == \"Violent\")\n{\n    msg.payload = 9;\n}\nelse if(str == \"Extreme\")\n{\n    msg.payload = 10;\n}\nelse\n{\n    msg.payload = 0;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 690,
+        "y": 100,
+        "wires": [
+            [
+                "0976a97f092fc7aa"
+            ]
+        ]
+    },
+    {
+        "id": "0976a97f092fc7aa",
+        "type": "ui_gauge",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "0568e1685f0b0c34",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "Level",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "10",
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "d005f754a064dae2",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "clear dashboard",
+        "func": "msg.payload = []\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 880,
+        "wires": [
+            [
+                "8da153c7379a2557",
+                "04ed4cc435fc20eb",
+                "2bddf649a0a9af13",
+                "e8db2076b7fd268b"
+            ]
+        ]
+    },
+    {
+        "id": "6edefbf660c0c9e5",
+        "type": "ui_button",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "2f810da370d502de",
+        "order": 3,
+        "width": 6,
+        "height": 3,
+        "passthru": false,
+        "label": "RESET CHART",
+        "tooltip": "Reset Chart",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "rand",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 340,
+        "y": 880,
+        "wires": [
+            [
+                "d005f754a064dae2"
+            ]
+        ]
+    },
+    {
+        "id": "a52985a8cf6ca494",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Count",
+        "func": "let count = flow.get(\"count\") || 0;\nlet is_active = flow.get(\"is_active\") || false;\nlet current_val = parseFloat(msg.payload);\nlet trigger_val = 3.9;\nlet reset_val = 2.0;\nif (current_val >= trigger_val && is_active === false)\n{\n    count = count + 1;\n    is_active = true;\n    flow.set(\"count\", count);\n}\nelse if (current_val < reset_val && is_active === true)\n{\n    is_active = false;\n}\nflow.set(\"is_active\", is_active);\nmsg.payload =\n{\n    count: count,\n    acceleration: current_val\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 690,
+        "y": 180,
+        "wires": [
+            [
+                "a93c5b79fcf39f68"
+            ]
+        ]
+    },
+    {
+        "id": "d5b04375a0e7b821",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/IR",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 300,
+        "wires": [
+            [
+                "6ec7d903998cb295"
+            ]
+        ]
+    },
+    {
+        "id": "a91947f14a289b20",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/MQ7",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 360,
+        "wires": [
+            [
+                "64d0f3a40b77278a",
+                "8a1a2b41772366d8",
+                "04ed4cc435fc20eb",
+                "6305209eae8e1dbc"
+            ]
+        ]
+    },
+    {
+        "id": "6ec7d903998cb295",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Check People",
+        "func": "let mes = msg.payload;\nif(mes == 1)\n{\n    msg.payload = \"There are people there.\"\n}\nelse\n{\n    msg.payload = \"No one is there.\"\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 300,
+        "wires": [
+            [
+                "9e3466ab21b8bf18"
+            ]
+        ]
+    },
+    {
+        "id": "9e3466ab21b8bf18",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "0568e1685f0b0c34",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "People",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 940,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "f9dce6a7ee204726",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "0568e1685f0b0c34",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Gas",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 930,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "2757b84f383be6c1",
+        "type": "mqtt out",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4",
+        "qos": "2",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "83e477b8d7f0e625",
+        "x": 750,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "2e54975935c36069",
+        "type": "ui_button",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "2f810da370d502de",
+        "order": 1,
+        "width": 6,
+        "height": 2,
+        "passthru": false,
+        "label": "ON",
+        "tooltip": "on",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "ON",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 310,
+        "y": 820,
+        "wires": [
+            [
+                "2757b84f383be6c1"
+            ]
+        ]
+    },
+    {
+        "id": "64d0f3a40b77278a",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Check Gas",
+        "func": "let mes = msg.payload;\nif(mes >= 2000)\n{\n    msg.payload = \"Have Gas\"\n}\nelse\n{\n    msg.payload = \"No Gas.\"\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 710,
+        "y": 360,
+        "wires": [
+            [
+                "f9dce6a7ee204726"
+            ]
+        ]
+    },
+    {
+        "id": "8a1a2b41772366d8",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "7ebd66193b6a407e",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Gas Value",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 710,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "04ed4cc435fc20eb",
+        "type": "ui_chart",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "7ebd66193b6a407e",
+        "order": 2,
+        "width": 6,
+        "height": 6,
+        "label": "Gas Graph",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "3000",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 710,
+        "y": 440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a073ed8de79bcf95",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "a57145f6e4326fc9",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Acceleration Value",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "6305209eae8e1dbc",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Gas to InfluxDB",
+        "func": "let mes = msg.payload;\nmsg.payload =\n{\n    gas: mes\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 720,
+        "y": 480,
+        "wires": [
+            [
+                "e49a9058c6a83150"
+            ]
+        ]
+    },
+    {
+        "id": "e1a15705cd9db924",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/Hum",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 520,
+        "wires": [
+            [
+                "e2dbc16766d11d41",
+                "2bddf649a0a9af13",
+                "ecfbc05440bd5c88"
+            ]
+        ]
+    },
+    {
+        "id": "a66137f929ef23a3",
+        "type": "mqtt in",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "topic": "Cenextgen/earthquake/4/Temp",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "83e477b8d7f0e625",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 390,
+        "y": 640,
+        "wires": [
+            [
+                "f5b144c31dcf7a4f",
+                "e8db2076b7fd268b",
+                "f057fe96b8c9ef24"
+            ]
+        ]
+    },
+    {
+        "id": "2bddf649a0a9af13",
+        "type": "ui_chart",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "d7520889be92a113",
+        "order": 3,
+        "width": 6,
+        "height": 6,
+        "label": "Humidity Graph",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 720,
+        "y": 560,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e2dbc16766d11d41",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "d7520889be92a113",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Humidity Value",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 720,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "e8db2076b7fd268b",
+        "type": "ui_chart",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "group": "c56f72c8cc2ab5d2",
+        "order": 3,
+        "width": 6,
+        "height": 6,
+        "label": "Temperature Graph",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "-50",
+        "ymax": "50",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 730,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f5b144c31dcf7a4f",
+        "type": "ui_text",
+        "z": "053bcc1f87ed49b3",
+        "group": "c56f72c8cc2ab5d2",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Temperature Value",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "ecfbc05440bd5c88",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Humidity to InfluxDB",
+        "func": "let mes = parseFloat(msg.payload);\nmsg.payload =\n{\n    humidity_num: mes\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 600,
+        "wires": [
+            [
+                "cb3df9861b644e57"
+            ]
+        ]
+    },
+    {
+        "id": "f057fe96b8c9ef24",
+        "type": "function",
+        "z": "053bcc1f87ed49b3",
+        "name": "Temperature to InfluxDB",
+        "func": "let mes = parseFloat(msg.payload);\nmsg.payload =\n{\n    temperature_num: mes\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 720,
+        "wires": [
+            [
+                "8fafd1fc3d681147"
+            ]
+        ]
+    },
+    {
+        "id": "e49a9058c6a83150",
+        "type": "influxdb out",
+        "z": "053bcc1f87ed49b3",
+        "influxdb": "6d79fa92cd69683d",
+        "name": "InfluxDB_Pak",
+        "measurement": "earthquake_sensor",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "Pak_DB",
+        "bucket": "test",
+        "x": 960,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "cb3df9861b644e57",
+        "type": "influxdb out",
+        "z": "053bcc1f87ed49b3",
+        "influxdb": "6d79fa92cd69683d",
+        "name": "InfluxDB_Pak",
+        "measurement": "earthquake_sensor",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "Pak_DB",
+        "bucket": "test",
+        "x": 980,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "8fafd1fc3d681147",
+        "type": "influxdb out",
+        "z": "053bcc1f87ed49b3",
+        "influxdb": "6d79fa92cd69683d",
+        "name": "InfluxDB_Pak",
+        "measurement": "earthquake_sensor",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "Pak_DB",
+        "bucket": "test",
+        "x": 1000,
+        "y": 720,
+        "wires": []
+    },
+    {
+        "id": "a93c5b79fcf39f68",
+        "type": "influxdb out",
+        "z": "053bcc1f87ed49b3",
+        "influxdb": "6d79fa92cd69683d",
+        "name": "InfluxDB_Pak",
+        "measurement": "earthquake_sensor",
+        "precision": "",
+        "retentionPolicy": "",
+        "database": "database",
+        "precisionV18FluxV20": "s",
+        "retentionPolicyV18Flux": "",
+        "org": "Pak_DB",
+        "bucket": "test",
+        "x": 900,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "efcf89afb14639c8",
+        "type": "inject",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 170,
+        "y": 420,
+        "wires": [
+            [
+                "c22fc160802923e8",
+                "1453a0cc8329c64a",
+                "11c24be82a76f8d1"
+            ]
+        ]
+    },
+    {
+        "id": "c22fc160802923e8",
+        "type": "random",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "low": "1900",
+        "high": "2100",
+        "inte": "true",
+        "property": "payload",
+        "x": 480,
+        "y": 420,
+        "wires": [
+            [
+                "6305209eae8e1dbc"
+            ]
+        ]
+    },
+    {
+        "id": "1453a0cc8329c64a",
+        "type": "random",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "low": "30",
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 480,
+        "y": 600,
+        "wires": [
+            [
+                "ecfbc05440bd5c88"
+            ]
+        ]
+    },
+    {
+        "id": "11c24be82a76f8d1",
+        "type": "random",
+        "z": "053bcc1f87ed49b3",
+        "name": "",
+        "low": "-10",
+        "high": "100",
+        "inte": "true",
+        "property": "payload",
+        "x": 480,
+        "y": 720,
+        "wires": [
+            [
+                "f057fe96b8c9ef24"
+            ]
+        ]
+    },
+    {
+        "id": "a3e72e3f38e32b8b",
+        "type": "ui_template",
+        "z": "ddc7bbca16cfa95d",
+        "group": "c80a3cc0193bdf07",
+        "name": "",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    .myclass{\n        border-radius: 12px !important;\n        box-shadow: 0 8px 35px rgba(0,0,0,0.4) !important;\n        border: 0.0001px solid white !important;\n        background-color : #000000 !important;\n    }\n    .myclass2{\n        border-radius: 999px !important;\n        background-color : red !important;\n    }\n    body{\n        background-image: url(\"/low.png\") !important ;\n        background-size: 80% !important ;\n        background-repeat: no-repeat;\n        background-position: center;\n    }\n</style>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 80,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "511993ec21778120",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "0c59155f630d2494",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "idcard",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "myclass",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 730,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "0ffea1a2a4a4f6fa",
+        "type": "remote-access",
+        "z": "ddc7bbca16cfa95d",
+        "confignode": "fd5820681d85df53",
+        "name": "",
+        "verbose": 0,
+        "x": 100,
+        "y": 80,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "0d46cbf56fbba78c",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "str",
+        "x": 110,
+        "y": 600,
+        "wires": [
+            [
+                "1c0a9f26aca1072e"
+            ]
+        ]
+    },
+    {
+        "id": "1c0a9f26aca1072e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 7",
+        "func": "var message = {\n    \"title\": \"ชื่อ\",\n    \"body\" : \"มาดูเร็วๆ 🫨🫨🫨\"\n};\n\nmsg.payload = message;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 240,
+        "y": 600,
+        "wires": [
+            [
+                "e20c100a8767e08e"
+            ]
+        ]
+    },
+    {
+        "id": "e20c100a8767e08e",
+        "type": "remote-notification",
+        "z": "ddc7bbca16cfa95d",
+        "confignode": "e7b58fd695281e9e",
+        "name": "",
+        "notificationTitle": "payload.title",
+        "notificationTitleType": "msg",
+        "notificationBody": "payload.body",
+        "notificationBodyType": "msg",
+        "notificationSound": "default",
+        "notificationSoundComputed": "payload.sound",
+        "notificationSoundComputedType": "msg",
+        "output": 1,
+        "x": 410,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ddee7650f083b2ff",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "100",
+        "payloadType": "num",
+        "x": 110,
+        "y": 540,
+        "wires": [
+            [
+                "a5ad2f7fa9f399ec"
+            ]
+        ]
+    },
+    {
+        "id": "64bffc96f3ee2ffa",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "Gas to InfluxDB",
+        "func": "let message = msg.payload;\nmsg.payload =\n{\n    gas: message\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "39225468578c042d",
+        "type": "ui_text_input",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "name",
+        "tooltip": "",
+        "group": "0c59155f630d2494",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 570,
+        "y": 80,
+        "wires": [
+            [
+                "72772d8fd78cde41"
+            ]
+        ]
+    },
+    {
+        "id": "a7e20bb58ac42e79",
+        "type": "ui_text_input",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "StudentID",
+        "tooltip": "",
+        "group": "0c59155f630d2494",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 580,
+        "y": 120,
+        "wires": [
+            [
+                "0ae46b446a5b23d1"
+            ]
+        ]
+    },
+    {
+        "id": "a5ad2f7fa9f399ec",
+        "type": "random",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "low": "0",
+        "high": "50",
+        "inte": "true",
+        "property": "payload",
+        "x": 240,
+        "y": 540,
+        "wires": [
+            [
+                "64bffc96f3ee2ffa"
+            ]
+        ]
+    },
+    {
+        "id": "26ef5b342d7238b0",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "send",
+        "func": "let name = flow.get(\"name\");\nlet studentID = flow.get(\"studentID\");\nlet idcard = flow.get(\"idcard\");\n\nvar check = msg.payload;\n\nif (check === \"ok\"){\n    msg.topic = \"INSERT INTO pak (idcard, studentID, name) VALUES (?, ?, ?)\";\n    msg.payload = [idcard, studentID, name];\n\n    return msg;\n}\n\n\n// if (check === \"ok\"){\n//     msg.payload = [\n//         {\n//             measurement: \"card_log\",\n//             tags: {\n//                 name: name,\n//                 studentID: studentID\n//             },\n//             fields: {\n//                 idcard: idcard\n//             },\n//             timestamp: new Date()   // หรือให้ Influx ทำเองก็ได้\n//         }\n//     ];\n//     return msg;\n// }",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 360,
+        "wires": [
+            [
+                "9684531ec9face79",
+                "cbd629d91b9c93dc"
+            ]
+        ]
+    },
+    {
+        "id": "9684531ec9face79",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 940,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "f68103fc29393d99",
+        "type": "inject",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "xxxx3x",
+        "payloadType": "str",
+        "x": 570,
+        "y": 200,
+        "wires": [
+            [
+                "511993ec21778120",
+                "01eb079d30881be1"
+            ]
+        ]
+    },
+    {
+        "id": "68cbe7a7cbcda6ad",
+        "type": "ui_button",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "group": "0c59155f630d2494",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "confirm",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "green",
+        "className": "",
+        "icon": "",
+        "payload": "ok",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 560,
+        "y": 360,
+        "wires": [
+            [
+                "26ef5b342d7238b0"
+            ]
+        ]
+    },
+    {
+        "id": "01eb079d30881be1",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETidcard",
+        "func": "flow.set(\"idcard\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0ae46b446a5b23d1",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETStudentID",
+        "func": "flow.set(\"studentID\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "72772d8fd78cde41",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETname",
+        "func": "flow.set(\"name\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cbd629d91b9c93dc",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 940,
+        "y": 340,
+        "wires": [
+            [
+                "8ca3e7412c786b1e"
+            ]
+        ]
+    },
+    {
+        "id": "8ca3e7412c786b1e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 12",
+        "func": "if (msg.error) {\n\n    // ตรวจ error duplicate (ER_DUP_ENTRY)\n    if (msg.error.code === \"ER_DUP_ENTRY\" || msg.error.errno === 1062) {\n        msg.payload = \"เคยกรอกแล้ว\";\n        return msg;\n    }\n\n    // Error อื่น ๆ\n    msg.payload = \"Error: \" + msg.error.message;\n    return msg;\n}\n\n// ถ้าไม่ error → insert สำเร็จ\nmsg.payload = \"บันทึกสำเร็จ\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 340,
+        "wires": [
+            [
+                "aa957c0867a1b7d5"
+            ]
+        ]
+    },
+    {
+        "id": "aa957c0867a1b7d5",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1310,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "4a3b9165037cb1a9",
+        "type": "mqtt in",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "topic": "5/rfid",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 570,
+        "y": 240,
+        "wires": [
+            [
+                "01eb079d30881be1",
+                "511993ec21778120"
+            ]
+        ]
+    },
+    {
+        "id": "c0c8f59fe136e42c",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "getById",
+        "func": "let id = msg.payload\nmsg.payload = [id]\nmsg.topic = \"SELECT * FROM `pak` WHERE idcard = ?;\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 560,
+        "wires": [
+            [
+                "6078b98517b16b2b"
+            ]
+        ]
+    },
+    {
+        "id": "6078b98517b16b2b",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1100,
+        "y": 560,
+        "wires": [
+            [
+                "d3901cccc3473c83",
+                "02c545ae2235d5f5",
+                "299bb516d217602a",
+                "a94332264cdd4db5"
+            ]
+        ]
+    },
+    {
+        "id": "d3901cccc3473c83",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "name",
+        "format": "{{msg.payload[0].name}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1270,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "02c545ae2235d5f5",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "StudentID",
+        "format": "{{msg.payload[0].StudentID}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1280,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "35f57a0bb56522fa",
+        "type": "mqtt in",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "topic": "5/rfid",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "4bf93674057dfbec",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 670,
+        "y": 560,
+        "wires": [
+            [
+                "c0c8f59fe136e42c",
+                "6aede1e589246f5c"
+            ]
+        ]
+    },
+    {
+        "id": "e299d9972a578274",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "Delete",
+        "func": "let idcard = flow.get(\"idcard\");\nlet check = msg.payload;\n\nif (check === \"ok\"){\n    msg.topic = \"DELETE FROM pak WHERE idcard = ?\";\n    msg.payload = [idcard];\n\n    return msg;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 870,
+        "y": 660,
+        "wires": [
+            [
+                "7a26d96d81701637"
+            ]
+        ]
+    },
+    {
+        "id": "7a26d96d81701637",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1060,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "49f183e2fe92ef39",
+        "type": "ui_dropdown",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "place": "Select option",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "value": "",
+                "label": ""
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "x": 340,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a71e25a429d6f92a",
+        "type": "ui_button",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "group": "0c59155f630d2494",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Delete",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "red",
+        "className": "",
+        "icon": "",
+        "payload": "ok",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 690,
+        "y": 660,
+        "wires": [
+            [
+                "e299d9972a578274"
+            ]
+        ]
+    },
+    {
+        "id": "299bb516d217602a",
+        "type": "switch",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "empty"
+            },
+            {
+                "t": "nempty"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1490,
+        "y": 560,
+        "wires": [
+            [
+                "6857b8947b26ab78"
+            ],
+            [
+                "243989206e3c384f",
+                "26f2a8c84c5fbbd2"
+            ]
+        ]
+    },
+    {
+        "id": "6857b8947b26ab78",
+        "type": "change",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "ยังไม่ลงทะเบียน",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1660,
+        "y": 520,
+        "wires": [
+            [
+                "8616aa525f367cae",
+                "e956b7f25aea664c"
+            ]
+        ]
+    },
+    {
+        "id": "8616aa525f367cae",
+        "type": "ui_toast",
+        "z": "ddc7bbca16cfa95d",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "red",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "Status",
+        "name": "Status",
+        "x": 1850,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e956b7f25aea664c",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "myclass",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 2030,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "243989206e3c384f",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "function 8",
+        "func": "msg.payload = {\n    Status: \"ลงทะเบียนแล้ว\",\n    Name: msg.payload[0].name,\n    StudentID: msg.payload[0].StudentID\n};\n\nmsg.payload = JSON.stringify(msg.payload, null, 2);   // แปลงเป็นข้อความอ่านง่าย\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1640,
+        "y": 600,
+        "wires": [
+            [
+                "8616aa525f367cae"
+            ]
+        ]
+    },
+    {
+        "id": "26f2a8c84c5fbbd2",
+        "type": "change",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "ลงทะเบียนแล้ว",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1660,
+        "y": 640,
+        "wires": [
+            [
+                "e956b7f25aea664c"
+            ]
+        ]
+    },
+    {
+        "id": "a94332264cdd4db5",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "send",
+        "func": "let name = msg.payload[0].name;\nlet studentID = msg.payload[0].StudentID;\nlet idcard = flow.get(\"idcard\");\nlet time = flow.get(\"time\");\n\nmsg.topic = \"INSERT INTO date (name, studentID, idcard, time, State) VALUES (?, ?, ?, ?, ?)\";\nmsg.payload = [name, studentID, idcard, time, \"มา\"];\n\nreturn msg;\n\n\n// if (check === \"ok\"){\n//     msg.payload = [\n//         {\n//             measurement: \"card_log\",\n//             tags: {\n//                 name: name,\n//                 studentID: studentID\n//             },\n//             fields: {\n//                 idcard: idcard\n//             },\n//             timestamp: new Date()   // หรือให้ Influx ทำเองก็ได้\n//         }\n//     ];\n//     return msg;\n// }",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1090,
+        "y": 620,
+        "wires": [
+            [
+                "6078b98517b16b2b"
+            ]
+        ]
+    },
+    {
+        "id": "ebd8e4963dd0612c",
+        "type": "ui_date_picker",
+        "z": "ddc7bbca16cfa95d",
+        "name": "",
+        "label": "date",
+        "group": "0c59155f630d2494",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "x": 570,
+        "y": 160,
+        "wires": [
+            [
+                "8a11fabce82aaa1e"
+            ]
+        ]
+    },
+    {
+        "id": "2250396c3d3e332f",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "SETtime",
+        "func": "flow.set(\"time\", msg.payload);\nreturn null; // ไม่ต้องส่งต่อ\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a40a340025931ffb",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 7",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1120,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "6aede1e589246f5c",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "getById",
+        "func": "let id = flow.get(\"idcard\");\nlet time = flow.get(\"time\");\nmsg.payload = [id, time]\nmsg.topic = \"SELECT * FROM `date` WHERE (idcard, time) = (?, ?);\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 520,
+        "wires": [
+            [
+                "4b01a23aaabf5584"
+            ]
+        ]
+    },
+    {
+        "id": "4b01a23aaabf5584",
+        "type": "mysql",
+        "z": "ddc7bbca16cfa95d",
+        "mydb": "96a28bbb72e41089",
+        "name": "",
+        "x": 1100,
+        "y": 520,
+        "wires": [
+            [
+                "91c15f4ae7a3c8cb",
+                "b3180ffaf3c58f42",
+                "171bb9e602ef3d43"
+            ]
+        ]
+    },
+    {
+        "id": "91c15f4ae7a3c8cb",
+        "type": "debug",
+        "z": "ddc7bbca16cfa95d",
+        "name": "debug 8",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1350,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "8a11fabce82aaa1e",
+        "type": "function",
+        "z": "ddc7bbca16cfa95d",
+        "name": "format",
+        "func": "// 1. รับค่า Timestamp จาก Date Picker\n// ค่าที่ส่งออกมาใน msg.payload คือ Timestamp (เป็นมิลลิวินาที)\nvar timestamp = msg.payload;\n\n// 2. สร้าง Date Object จาก Timestamp\nvar dateObject = new Date(timestamp);\n\n// 3. ดึงค่า วัน เดือน ปี (เป็นตัวเลข)\nvar day = dateObject.getDate();\n// เดือน: ต้องบวก 1 เพราะ getMonth() จะเริ่มจาก 0 (ม.ค. = 0)\nvar month = dateObject.getMonth() + 1; \nvar year = dateObject.getFullYear();\n\n// 4. จัดรูปแบบ วัน/เดือน/ปี ให้อ่านง่าย\n// ตัวอย่างรูปแบบ: 12/01/2025\nvar formattedDate = day.toString().padStart(2, '0') + '/' + \n                    month.toString().padStart(2, '0') + '/' + \n                    year;\n                    \n// 5. เตรียมค่า msg.payload ใหม่ (คุณสามารถส่งค่าได้หลายแบบ)\n\n// ตัวอย่างที่ 1: ส่งเป็นข้อความรวม\nmsg.payload = formattedDate; \n// ผลลัพธ์: \"12/01/2025\"\n\n// ตัวอย่างที่ 2: ส่งเป็น Object ที่มีค่าแยกกัน (มีประโยชน์กว่า)\n/*\nmsg.payload = {\n    timestamp: timestamp,\n    day: day,\n    month: month,\n    year: year,\n    formatted: formattedDate\n};\n*/\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 950,
+        "y": 140,
+        "wires": [
+            [
+                "a40a340025931ffb",
+                "2250396c3d3e332f"
+            ]
+        ]
+    },
+    {
+        "id": "b3180ffaf3c58f42",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "มาป่าว",
+        "format": "{{msg.payload[0].State}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "171bb9e602ef3d43",
+        "type": "ui_text",
+        "z": "ddc7bbca16cfa95d",
+        "group": "19bfb56d82d66af6",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "วันที่",
+        "format": "{{msg.payload[0].time}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1290,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "37e16736f3152673",
+        "type": "ui_gauge",
+        "z": "b273f36d01ddb408",
+        "name": "",
+        "group": "9fc9aefe6a2bcc4a",
+        "order": 2,
+        "width": 5,
+        "height": 4,
+        "gtype": "gage",
+        "title": "{{msg.topic}}",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "3",
+        "seg2": "7",
+        "diff": false,
+        "className": "",
+        "x": 550,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "41a4b4932663ba60",
+        "type": "ui_media",
+        "z": "b273f36d01ddb408",
+        "group": "9fc9aefe6a2bcc4a",
+        "name": "",
+        "width": 5,
+        "height": 3,
+        "order": 1,
+        "category": "tachyon",
+        "file": "tachyon.gif",
+        "layout": "adjust",
+        "showcontrols": true,
+        "loop": true,
+        "onstart": false,
+        "muted": true,
+        "scope": "local",
+        "tooltip": "",
+        "x": 670,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0eee0a1bdcf5cd27",
+        "type": "ui_slider",
+        "z": "b273f36d01ddb408",
+        "name": "",
+        "label": "slider",
+        "tooltip": "",
+        "group": "9fc9aefe6a2bcc4a",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "className": "",
+        "x": 190,
+        "y": 180,
+        "wires": [
+            [
+                "d5e07f972cb69fc6"
+            ]
+        ]
+    },
+    {
+        "id": "d5e07f972cb69fc6",
+        "type": "function",
+        "z": "b273f36d01ddb408",
+        "name": "function 9",
+        "func": "var level = msg.payload\nif (level >= 5){\n    msg.topic = \"high-cortisal\";\n}\nelse if(level < 5){\n    msg.topic = \"low-cortisal\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 180,
+        "wires": [
+            [
+                "37e16736f3152673"
+            ]
+        ]
+    },
+    {
+        "id": "c4f2d41e34676488",
+        "type": "mqtt in",
+        "z": "b273f36d01ddb408",
+        "name": "",
+        "topic": "mqtt/level",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "489db2f6b5b66584",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 200,
+        "y": 240,
+        "wires": [
+            [
+                "d5e07f972cb69fc6"
+            ]
+        ]
+    },
+    {
+        "id": "5b9825dd16c39ce1",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-contrib-remote": "2.0.4",
+            "node-red-node-serialport": "2.0.3",
+            "node-red-contrib-influxdb": "0.7.0",
+            "node-red-node-mysql": "2.0.0",
+            "node-red-contrib-ui-led2": "0.4.19",
+            "node-red-node-random": "0.4.1",
+            "node-red-contrib-keypress": "1.0.1",
+            "node-red-node-ui-webcam": "0.5.0",
+            "node-red-contrib-ui-media": "2.0.0"
+        }
+    }
+]
